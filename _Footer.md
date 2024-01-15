@@ -1,0 +1,1 @@
+Author: Written and Edited by Scott Bradley
