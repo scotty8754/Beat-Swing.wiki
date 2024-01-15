@@ -2,7 +2,7 @@
 
 
 
-**Swing music**, with its infectious rhythms and melodic improvisations, has captivated listeners for decades. Originally influenced by traditional swing music, beat swing is a dynamic and exciting subgenre that combines elements of live swing music with electronic music. In this article, we will explore the origins, instrumentation, and unique features of beat swing.
+**Swing music**, with its infectious rhythms and melodic improvisations, has captivated listeners for decades. Originally influenced by traditional swing music, **beat swing** is a dynamic and exciting subgenre that combines elements of live swing music with electronic music. In this article, we will explore the origins, instrumentation, and unique features of beat swing.
 
 Traditionally, swing music featured a classic lineup of instruments including the **piano**, **clarinet**, **saxophone**, **trumpet**, **trombone**, **jazz drum kit**, **guitar**, and **double bass**. These instruments formed the backbone of swing music, creating a rich and vibrant sound that was both energetic and sophisticated. However, with the advent of technology, new possibilities emerged for musicians to experiment and push the boundaries of swing music.
 
